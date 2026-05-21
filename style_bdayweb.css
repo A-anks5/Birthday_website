@@ -1,0 +1,111 @@
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #a2d2ff;
+    color: #ffffff;
+    background: linear-gradient(#a2d2ff,#efb0c9);
+}
+#image{
+    width: 150px;
+    border-radius: 100px;
+    border: 5px solid #efb0c9;
+}
+h1, h2, h3, h4, p{
+    text-shadow: 0px 0px 1px black;
+}
+#bage{
+    background: #efb0c9;
+    padding: 7px 12px;
+    border-radius: 5px;
+    margin: 16px 0px -10px 0px;
+}
+#bdate{
+    background: #efb0c9;
+    padding: 7px 12px;
+    border-radius: 5px; 
+}
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gift-section{
+    margin-top: 35px;
+}
+.text{
+    margin-bottom: -5px;
+}
+.msg{
+    font-size: 15px;
+}
+.text1{
+    margin-top: 50px;
+}
+.gift-img{
+    width: 400px;
+    height: 400px;
+    border: 4px solid white;
+    border-radius: 6px;
+    background-image: url("../Images/Gift\ box.jpg");
+    background-size: cover;
+    margin: 0px auto;
+}
+.gift-img:hover{
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZzRvbWl4Y3Q0b2xuYzllYW81dWdoY2RmbGcyOGp3MmY3NmhxZnFldCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/94NvXVIbiJzaCrb9Vq/giphy.gif");
+}
+.gift2-img{
+    width: 400px;
+    height: 400px;
+    border: 4px solid white;
+    border-radius: 6px;
+    background-image: url("../Images/Gift\ box.jpg");
+    background-size: cover;
+    margin: 0px auto;
+}
+.gift2-img:hover{
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzV6eGFnd2lyaWVrM2JvZzB5a2NzbmRnYnQxcWczNmpjbjUyZ2J2dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/oNTKOtv8Lbg47AvZ2o/giphy.gif");
+}
+.gift3-img{
+    width: 400px;
+    height: 400px;
+    border: 4px solid white;
+    border-radius: 6px;
+    background-image: url("../Images/Gift\ box.jpg");
+    background-size: cover;
+    margin: 0px auto;
+}
+.gift3-img:hover{
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWZsMmg5Yzl2OGpyNGYzcXdudnE3OHJmMXlheXRsM3BsY2F5MHNiayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fvrfW6FkwTvYcZCvsy/giphy.gif");
+}
+.gift4-img{
+    width: 400px;
+    height: 400px;
+    border: 4px solid white;
+    border-radius: 6px;
+    background-image: url("../Images/Gift\ box.jpg");
+    background-size: cover;
+    margin: 0px auto;
+}
+.gift4-img:hover{
+    background-image: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzZsbHV1N25tcXJvcjNiM2RnbmxwenB2OGx2OWd3dmhwejhveWEzeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cfIHRe85kXMJPsa026/giphy.gif");
+}
+.gift5-img{
+    width: 400px;
+    height: 200px;
+    border: 4px solid white;
+    border-radius: 6px;
+    background-image: url("../Images/Gift\ box.jpg");
+    background-size: cover;
+    margin: 0px auto;
+}
+.gift5-img:hover{
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHg5cnEzMjFsYzMzeDBrdHdzcjhybzg0aXA2bDd0Mm03M3NzandsZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8Iv5lqKwKsZ2g/giphy.gif");
+}
+.link{
+    margin-top: 50px 0px 10px 0px;
+}
+a{
+    color: #ffffff;
+}
